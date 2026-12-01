@@ -1,16 +1,21 @@
-## Hi there 👋
+### Привет! Я Александр Авдеев
 
-<!--
-**avd-security/avd-security** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Дипломированный инженер полного цикла: **hardware → software → ИБ**.
 
-Here are some ideas to get you started:
+Разбираю на практике, как устроена IT-сфера на всех ее уровнях: от аппаратной части до системного администрирования, программирования и информационной безопасности. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Направления работы:
+
+* **Hardware** - DIY-проекты, пайка, электроника, схемотехника, программирование микроконтроллеров, компьютерное железо (сборка и диагностика). 
+* **Software** - программирование, администрирование операционных систем, автоматизация рутинных задач и написание скриптов. 
+* **NetSec** - сетевые технологии и информационная безопасность, построение сетевой инфраструктуры и ее защита, разбор конфигураций, работа со средствами технической и криптографической защиты информации.
+
+---
+
+### Где меня найти и почитать
+
+* **Telegram-канал** (рабочие заметки, скрипты, анонсы): [t.me](https://t.me/avd_security)
+* **Блог на Хабре** (подробные статьи и руководства): [habr.com](https://habr.com/ru/users/avd_security/)
+* **Канал в MAX** (зеркало блога): [Присоединиться в MAX](https://max.ru/join/x1aHSMuUQ1KoAalrnkLjg1_IjeUC9RZdtXseNZ4UT3I)
